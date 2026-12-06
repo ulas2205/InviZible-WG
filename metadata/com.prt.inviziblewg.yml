@@ -1,0 +1,12 @@
+# F-Droid metadata draft
+Categories:
+  - Internet
+  - Security
+License: GPL-3.0-only
+SourceCode: https://github.com/ulas2205/InviZible-WG
+AutoName: InviZible WG
+Summary: "Privacy proxy with Tor, DNSCrypt, I2P and WireGuard"
+
+RepoType: git
+Repo: https://github.com/ulas2205/InviZible-WG
+# TODO: Builds section after the first tagged release build is verified.

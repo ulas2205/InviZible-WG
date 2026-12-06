@@ -1,0 +1,44 @@
+# Add project specific ProGuard rules here.
+# You can control the set of applied configuration files using the
+# proguardFiles setting in build.gradle.
+#
+# For more details, see
+#   http://developer.android.com/guide/developing/tools/proguard.html
+
+# If your project uses WebView with JS, uncomment the following
+# and specify the fully qualified class name to the JavaScript interface
+# class:
+#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
+#   public *;
+#}
+
+# Uncomment this to preserve the line number information for
+# debugging stack traces.
+#-keepattributes SourceFile,LineNumberTable
+
+# If you keep the line number information, uncomment this to
+# hide the original source file name.
+#-renamesourcefileattribute SourceFile
+
+#-keep public class pan.alexander.tordnscrypt.vpn.** {
+#  public *;
+#}
+
+-keepclassmembers,allowoptimization,allowobfuscation public class com.android.billingclient.api.** {*;}
+#fix android.view.InflateException: Error inflating class com.google.android.material.chip.Chip for Android 4.4.2
+-keepclassmembers,allowoptimization,allowobfuscation public class com.google.android.material.chip.** {*;}
+
+-keepattributes *Annotation*,SourceFile,LineNumberTable,Signature
+-keep class kotlin.coroutines.Continuation
+
+-keepclassmembers,allowoptimization,allowobfuscation public class pan.alexander.tordnscrypt.dialogs.ExtendedDialogFragment {*;}
+
+# Room instantiates WorkManager's generated database with a no-argument constructor.
+-keepclassmembers class androidx.work.impl.WorkDatabase_Impl {
+    public <init>();
+}
+
+# WireGuard tunnel library (Go JNI bridge): keep classes referenced from
+# native code and by the library's manifest-declared VpnService.
+-keep class com.wireguard.** { *; }
+-keepclassmembers class com.wireguard.** { *; }

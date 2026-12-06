@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    tools:context=".wireguard.WireguardAppsActivity">
+
+    <RadioGroup
+        android:id="@+id/rgWgMode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbModeAll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/wg_apps_mode_all" />
+
+        <RadioButton
+            android:id="@+id/rbModeIncluded"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/wg_apps_mode_included" />
+
+        <RadioButton
+            android:id="@+id/rbModeExcluded"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/wg_apps_mode_excluded" />
+    </RadioGroup>
+
+    <ListView
+        android:id="@+id/lvWgApps"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:layout_weight="1"
+        android:choiceMode="multipleChoice" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnWgAppsSave"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="@string/wg_apps_save" />
+
+</androidx.appcompat.widget.LinearLayoutCompat>
