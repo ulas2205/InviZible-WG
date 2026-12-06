@@ -42,3 +42,6 @@
 # native code and by the library's manifest-declared VpnService.
 -keep class com.wireguard.** { *; }
 -keepclassmembers class com.wireguard.** { *; }
+# WireGuard classes carry JSR-305 annotations that are not shipped in the APK.
+-dontwarn javax.annotation.**
+-dontwarn javax.annotation.meta.**

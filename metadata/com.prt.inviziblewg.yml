@@ -9,4 +9,11 @@ Summary: "Privacy proxy with Tor, DNSCrypt, I2P and WireGuard"
 
 RepoType: git
 Repo: https://github.com/ulas2205/InviZible-WG
-# TODO: Builds section after the first tagged release build is verified.
+
+Builds:
+  - versionName: 7.6.0-wg1
+    versionCode: 27903
+    commit: v7.6.0-wg1
+    subdir: .
+    gradle:
+      - assembleFdroidArm64Release
