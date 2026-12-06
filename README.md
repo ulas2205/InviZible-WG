@@ -5,7 +5,8 @@
 
 ### Download
 
-- Android APK (arm64): [Releases](https://github.com/ulas2205/InviZible-WG/releases)
+- Android APK (arm64): [invizible-wg-7.6.0-wg1-arm64.apk](https://github.com/ulas2205/InviZible-WG/releases/download/v7.6.0-wg1/invizible-wg-7.6.0-wg1-arm64.apk)
+- All releases: [Releases](https://github.com/ulas2205/InviZible-WG/releases)
 
 ## About this fork
 
