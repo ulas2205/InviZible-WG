@@ -1,19 +1,91 @@
-# F-Droid metadata draft
 Categories:
+  - DNS & Hosts
+  - Firewall
   - Internet
   - Security
-License: GPL-3.0-only
+  - VPN & Proxy
+License: GPL-3.0-or-later
+AuthorName: Ulaş Çavuşoğlu
+AuthorEmail: ulascavusoglu@gmail.com
+WebSite: https://github.com/ulas2205/InviZible-WG
 SourceCode: https://github.com/ulas2205/InviZible-WG
+IssueTracker: https://github.com/ulas2205/InviZible-WG/issues
+Changelog: https://github.com/ulas2205/InviZible-WG/releases
+Bitcoin: bc1qwldk2dzlvxc6xqyvtxqz6ade90srvlxkvxfazs
+
 AutoName: InviZible WG
-Summary: "Privacy proxy with Tor, DNSCrypt, I2P and WireGuard"
+Summary: Tor, DNSCrypt, I2P and WireGuard privacy proxy
+Description: |
+  InviZible WG is a fork of Gedsh's InviZible Pro with added WireGuard
+  support. It combines Tor, DNSCrypt and Purple I2P with the official
+  WireGuard tunnel library: import WireGuard profiles (single .conf
+  file or ZIP), start and stop tunnels, optionally route WireGuard
+  DNS through DNSCrypt, and include or exclude individual apps.
+
+  The original InviZible work is by Gedsh and the upstream contributors
+  (https://github.com/Gedsh/InviZible). This fork is independent and
+  not affiliated with the upstream project.
 
 RepoType: git
-Repo: https://github.com/ulas2205/InviZible-WG
+Repo: https://github.com/ulas2205/InviZible-WG.git
 
 Builds:
   - versionName: 7.6.0-wg1
     versionCode: 27903
     commit: v7.6.0-wg1
-    subdir: .
+    subdir: tordnscrypt
+    submodules: true
+    sudo:
+      - apt-get update
+      - apt-get install -y autogen automake autopoint bzip2 g++ gettext libc-dev libtool
+        make pkg-config rename shtool golang-go
     gradle:
-      - assembleFdroidArm64Release
+      - fdroid
+      - arm64
+    srclibs:
+      - go@go1.23.0
+    prebuild:
+      - sed -i -e 's/compileSdkVersion 37/compileSdk { version = release(37) { minorApiLevel
+        = 0 } }/' build.gradle
+      - cd libs
+      - ./prebuild
+      - sed -i -e '/bash/aset -euxo pipefail' build
+      - sed -i -e 's/CONFIG_OPTS=()/CONFIG_OPTS=("--disable-Werror")/' libzmq/builds/android/build.sh
+      - export goVersion=$(find . -iname "go.mod" -exec grep "toolchain go" {} \;
+        | sort -u | tail -n1 | cut -d" " -f2)
+      - '[[ $goVersion ]]'
+      - git -C $$go$$ checkout -f $goVersion
+      - export ndkVersion=$(grep ndk_version\= build | cut -d "=" -f2)
+      - '[[ $ndkVersion ]]'
+      - sdkmanager 'cmake;3.31.6' "ndk;$ndkVersion"
+    scanignore:
+      - tordnscrypt/libs/dnscrypt-proxy/vendor/github.com/oneregex/revera/go/data.bin
+    scandelete:
+      - PurpleI2PBuildScript/external
+      - tordnscrypt/libs
+      - TorBuildScript/external
+    build:
+      - pushd $$go$$/src
+      - ./make.bash
+      - popd
+      - export GOPATH=$$go$$
+      - export PATH="$GOPATH/bin:$PATH"
+      - cd libs
+      - ./build arm64
+      - mv Nflog-android conjure dnscrypt-proxy libzmq lyrebird snowflake ~
+
+MaintainerNotes: Arm64-only build of the InviZible WG fork (WireGuard support added on top
+  of Gedsh/InviZible). The WireGuard tunnel library is consumed as the Maven
+  dependency com.wireguard.android:tunnel:1.0.20260102 (Apache-2.0); if F-Droid
+  policy requires building it from source, it can be added as an srclib.
+  Upstream build recipe adapted from pan.alexander.tordnscrypt.stable 7.6.0.
+
+AllowedAPKs: arm64-v8a
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags ^v[\d.]+-wg\d+$
+VercodeOperation:
+  - 100 * %c + 3
+UpdateCheckData: tordnscrypt/build.gradle|versionCode\s(\d+)|.|versionName\s"([\d\w.-]+)"
+CurrentVersion: 7.6.0-wg1
+CurrentVersionCode: 27903

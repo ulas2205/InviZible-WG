@@ -1,1 +1,1 @@
-Combine the strengths of Tor, DNSCrypt and I2P for security and anonymity
+Tor, DNSCrypt, I2P and WireGuard combined for privacy and anonymity

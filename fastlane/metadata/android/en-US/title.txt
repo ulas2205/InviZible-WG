@@ -1,1 +1,1 @@
-InviZible Pro: Tor & Firewall, DNSCrypt & I2P
+InviZible WG: Tor, WG & Firewall, DNSCrypt & I2P

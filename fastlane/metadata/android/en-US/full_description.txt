@@ -1,6 +1,8 @@
 <i>Preserves privacy, prevents tracking, and provides access to restricted and hidden online content.</i>
 
-<i>InviZible Pro</i> combines the strengths of Tor, DNSCrypt, and Purple I2P to provide a comprehensive solution for online privacy, security, and anonymity.
+<i>InviZible WG</i> is a fork of Gedsh's InviZible Pro with added WireGuard support. It combines the strengths of Tor, DNSCrypt, Purple I2P and WireGuard to provide a comprehensive solution for online privacy, security, and anonymity.
+
+<b>WireGuard</b> runs through the official WireGuard tunnel library: import profiles (single .conf file or ZIP), start and stop tunnels in one tap, optionally route WireGuard DNS through DNSCrypt, and include or exclude individual apps from the tunnel.
 
 <b>Tor</b> is responsible for privacy and anonymity. It acts like an unlimited free VPN proxy, but does so in the most secure way possible. Tor uses military-grade encryption and routes your internet traffic through a network of volunteer-run proxy servers. This helps protect your identity and location by hiding your IP address. It allows you to browse the internet anonymously, access websites that are otherwise restricted, and communicate privately. Tor also allows access to websites hosted on the Tor network, known as "onion services" or dark web, which are not accessible through regular browsers.
 
@@ -10,12 +12,13 @@
 
 <b>Firewall</b> is a security feature that helps protect your device from unauthorized access and potential threats.  It acts as a filter for incoming and outgoing network traffic, allowing you to control which apps can access the internet. By setting up firewall rules, you can choose to block or allow internet connection for individual apps. This helps enhance your privacy and security by preventing unauthorized communication and protecting your data while using your phone.
 
-InviZible Pro can utilize root access, if available on your device, or use a local VPN to deliver internet traffic directly to the Tor, DNSCrypt, and I2P networks.
+InviZible WG can utilize root access, if available on your device, or use a local VPN to deliver internet traffic directly to the Tor, DNSCrypt, I2P and WireGuard networks.
 
 <b>Core Features:</b>
 ✔ <b>Tor Network</b> - Achieve full anonymity, bypass censorship, and access .onion sites securely
 ✔ <b>DNSCrypt</b> - Encrypt DNS queries to prevent ISP monitoring and manipulation
 ✔ <b>I2P (Invisible Internet Project)</b> - Secure and private decentralized networking
+✔ <b>WireGuard</b> - Fast tunnels with profile import (conf/ZIP) and per-app filtering
 ✔ <b>Advanced Firewall</b> - Restrict internet access per app and block unauthorized connections
 ✔ <b>No Root Access Required</b> - Works seamlessly on all devices without modifications
 ✔ <b>Maintain complete privacy without a paid VPN</b> - Stay anonymous for free
