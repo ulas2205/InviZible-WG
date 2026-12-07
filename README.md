@@ -12,6 +12,8 @@
 
 InviZible WG is a fork of **[InviZible](https://github.com/Gedsh/InviZible) by Gedsh**, with added **WireGuard** support: import WireGuard profiles (single `.conf` or ZIP), run them through the official WireGuard tunnel library, optionally route WireGuard DNS through DNSCrypt, and include/exclude individual apps.
 
+Maintained by **Ulaş Çavuşoğlu** ([@ulas2205](https://github.com/ulas2205)).
+
 Original project: https://github.com/Gedsh/InviZible — all credit for the original Tor/DNSCrypt/I2P work goes to Gedsh and the upstream contributors. This fork is developed independently and is not affiliated with the upstream project.
 
 Licensed under the **GNU General Public License v3** (see `LICENSE`).
