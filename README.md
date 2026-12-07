@@ -85,38 +85,28 @@ You can flexibly configure **InviZible Pro** itself, as well as its modules - **
 
 **InviZible Pro** can be used both with a rooted or non-rooted device.
 
-Please visit the [wiki](https://github.com/Gedsh/InviZible/wiki) to find out how to use it.
+Please visit the [upstream wiki](https://github.com/Gedsh/InviZible/wiki) to find out how to use the original app.
 
 Depending on the rooting method and device specifics, an application may be incompatible with some android phones.
 
 
 ## Support
 
-For questions, feature requests and bug reports, you can use GitHub.
+For this fork (WireGuard support and releases), contact the maintainer:
 
-**Official site: [invizible.net](https://invizible.net)**
+- **Maintainer:** Ulaş Çavuşoğlu — [@ulas2205](https://github.com/ulas2205)
+- **Issues / questions / feature requests:** [GitHub Issues for this repository](https://github.com/ulas2205/InviZible-WG/issues)
 
-### International:
- 
-Telegram channel: [InviZiblePro](https://t.me/InviZiblePro)
+### Upstream project (original InviZible Pro, not this fork)
 
-Telegram group: [InviZiblePro_Group](https://t.me/InviZiblePro_Group)
+- Official site: [invizible.net](https://invizible.net)
+- Telegram channel: [InviZiblePro](https://t.me/InviZiblePro)
+- Telegram group: [InviZiblePro_Group](https://t.me/InviZiblePro_Group)
+- Matrix group: [Matrix](https://matrix.to/#/#invizible-pro-en:matrix.org)
+- For Russian-speaking users: Telegram [InviZiblePro](https://t.me/InviZibleProRus) / [group](https://t.me/InviZibleProRus_Group) / [Matrix](https://matrix.to/#/#invizible-pro-ru:matrix.org)
 
-Matrix group: [Matrix](https://matrix.to/#/#invizible-pro-en:matrix.org)
-
-### For Russian-speaking users:
-
-Telegram channel: [InviZiblePro](https://t.me/InviZibleProRus)
-
-Telegram group: [InviZiblePro_Group](https://t.me/InviZibleProRus_Group)
-
-Matrix group: [Matrix](https://matrix.to/#/#invizible-pro-ru:matrix.org)
-
-There is support for the latest version of **InviZible Pro** only.
-
-There is no support for things that are not directly related to **InviZible Pro**.
-
-There is no support for building and developing things by yourself.
+Upstream support covers the latest **InviZible Pro** only, and does not cover
+unrelated topics or building/developing upstream yourself.
 
 ## Contributing
 
@@ -187,6 +177,8 @@ Ulaş Çavuşoğlu
 [GNU General Public License version 3](https://www.gnu.org/licenses/gpl-3.0.txt)
 
 Copyright (c) 2019-2026 Garmatin Oleksandr invizible.soft@gmail.com
+
+WireGuard fork modifications Copyright (c) Ulaş Çavuşoğlu (https://github.com/ulas2205)
 
 All rights reserved
 
