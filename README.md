@@ -164,17 +164,21 @@ This product is produced independently from the **Tor®**, **DNSCrypt**, **Purpl
 and carries no guarantee from The Above Projects about quality, suitability or anything else.
 
 ## Donations
-**Patreon**: https://www.patreon.com/inviziblepro
 
-**BTC**: 1GfJwiHG6xKCQCpHeW6fELzFfgsvcSxVUR
+If this fork is useful to you, you can buy me a coffee:
 
-**BCH**: qzl4w4ahh7na2z23056qawwdyuclkgty5gc4q8tw88
+**Bitcoin (BTC):**
 
-**USDT**: 0xdA1Dd53FE6501140E3Dcd5134323dfccF20aD536
+```
+bc1qwldk2dzlvxc6xqyvtxqz6ade90srvlxkvxfazs
+```
 
-**XLM**: GBID6I3VYR4NIFLZWI3MEQH3M2H72COC3HQDI5WMYYQGAC3TE55TSKAX
+**IBAN (bank transfer; payments must be made in TL):**
 
-**XMR** 82WFzofvGUdY52w9zCfrZWaHVqEDcJH7y1FujzvXdGPeU9UpuFNeCvtCKhtpC6pZmMYuCNgFjcw5mHAgEJQ4RTwV9XRhobX
+```
+TR22 0003 2000 0000 0090 2780 07
+Ulaş Çavuşoğlu
+```
 
 ## License
 
